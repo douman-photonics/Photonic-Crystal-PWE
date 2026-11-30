@@ -80,11 +80,14 @@ $$
 $$
 
 The reported band gap corresponds to the frequency interval between the first and second bands along the sampled high-symmetry path.
+
 ## Simulation Results
 
-The calculated photonic band structure and the corresponding density of states are shown below.
+The calculated photonic band structure and the corresponding density of states are shown below:
+
 
 ![Photonic Band Structure and Density of States](Results/band_structure_dos.png)
+
 
 ## Requirements
 
