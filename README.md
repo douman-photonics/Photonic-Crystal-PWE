@@ -27,27 +27,27 @@ The dielectric rods are assumed to be embedded in a homogeneous air background.
 
 ## Methodology
 
-The simulation uses the Plane Wave Expansion method to solve the frequency-domain Maxwell eigenvalue problem.
+The simulation uses the Plane Wave Expansion (PWE) method to solve the frequency-domain Maxwell eigenvalue problem.
 
 The dielectric function is expanded in a Fourier series, and its Fourier coefficients are used to construct the dielectric matrix.
 
 The resulting generalized eigenvalue problem is:
 
-\[
+$$
 A\mathbf{E}=\lambda B\mathbf{E}
-\]
+$$
 
 where \(A\) is the diagonal wave-vector matrix, \(B\) is the dielectric matrix, and \(\lambda\) is related to the normalized frequency by:
 
-\[
+$$
 \lambda=\left(\frac{\omega a}{2\pi c}\right)^2
-\]
+$$
 
 The eigenvalue problem is solved at each wave vector along the high-symmetry path:
 
-\[
+$$
 \Gamma \rightarrow X \rightarrow M \rightarrow \Gamma
-\]
+$$
 
 ## Simulation Outputs
 
@@ -65,7 +65,7 @@ The MATLAB implementation provides:
 
 The first photonic band gap obtained from the current simulation is approximately:
 
-| Quantity | Value |
+| **Quantity** | **Value** |
 |---|---:|
 | Lower band edge | 0.285631 |
 | Upper band edge | 0.420763 |
@@ -74,11 +74,11 @@ The first photonic band gap obtained from the current simulation is approximatel
 
 All frequencies are expressed in normalized units:
 
-\[
+$$
 \frac{\omega a}{2\pi c}
-\]
+$$
 
-The reported band gap corresponds to the first and second bands along the sampled high-symmetry path.
+The reported band gap corresponds to the frequency interval between the first and second bands along the sampled high-symmetry path.
 
 ## Requirements
 
