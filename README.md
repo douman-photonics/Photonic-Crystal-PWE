@@ -118,3 +118,7 @@ Photonic-Crystal-PWE/
 
 M.Sc. in Photonics  
 Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
+## Reference
+
+The theoretical framework and Plane Wave Expansion methodology used in this project are based on:
+K. Sakoda, *Optical Properties of Photonic Crystals*, 2nd Edition, Springer, 2005.
