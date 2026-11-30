@@ -72,7 +72,6 @@ The first photonic band gap obtained from the current simulation is approximatel
 | Absolute gap width | 0.135132 |
 | Relative gap width | 38.26% |
 
-![Photonic Band Structure and Density of States](Results/band_structure_dos.png) 
 
 All frequencies are expressed in normalized units:
 
@@ -81,6 +80,11 @@ $$
 $$
 
 The reported band gap corresponds to the frequency interval between the first and second bands along the sampled high-symmetry path.
+## Simulation Results
+
+The calculated photonic band structure and the corresponding density of states are shown below.
+
+![Photonic Band Structure and Density of States](Results/band_structure_dos.png)
 
 ## Requirements
 
