@@ -121,10 +121,12 @@ Photonic-Crystal-PWE/
 
 ## Author
 
-**Douman**
+**Douman**  
+PhD Student in Photonics  
+University of Tabriz
 
-M.Sc. in Photonics  
-Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
+
 ## Reference
 
 The theoretical framework and Plane Wave Expansion methodology used in this project are based on:
